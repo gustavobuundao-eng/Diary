@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Um diario visual em estilo scrapbook, com fotos, rabiscos, colagens e memorias."
+    />
+    <title>Diario Visual de Arcadia</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="custom-cursor" aria-hidden="true"></div>
+
+    <header class="site-header" id="topo">
+      <a class="brand-mark" href="#topo" aria-label="Ir para o inicio">
+        <span>Arcadia</span>
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 3l4.9 14.6h15.4L31.9 26.7l4.8 14.8L24 32.3 11.3 41.5l4.8-14.8L3.7 17.6h15.4L24 3z" />
+        </svg>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegacao principal">
+        <a href="#inicio" class="is-active">Inicio</a>
+        <a href="#diario">Diario</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#arquivos">Arquivos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero paper-section" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title">
+            <span class="cutout cutout-red">Diario</span>
+            <span class="brush-word">visual</span>
+            <span class="script-line">de</span>
+            <span class="tape-title">Arcadia</span>
+          </h1>
+
+          <p>
+            Fotos, rabiscos e memorias montadas como paginas arrancadas de um
+            caderno.
+          </p>
+
+          <div class="hero-actions" aria-label="Acoes principais">
+            <a class="btn btn-primary" href="#diario">Abrir diario</a>
+            <a class="btn btn-secondary" href="#galeria">Ver galeria</a>
+          </div>
+
+          <aside class="cursor-note" aria-label="Nota sobre cursor personalizado">
+            <svg viewBox="0 0 80 80" aria-hidden="true">
+              <path d="M43 5l7.5 22.5H74L55 41.2 62.5 65 43 50.8 23.5 65 31 41.2 12 27.5h23.5L43 5z" />
+              <circle cx="43" cy="36" r="18" />
+              <path d="M43 18v36M25 36h36M30 23l26 26M56 23L30 49" />
+            </svg>
+            <span>este e meu cursor</span>
+          </aside>
+        </div>
+
+        <div class="hero-collage" aria-label="Colagem fotografica">
+          <figure class="photo-frame photo-main">
+            <img
+              src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85"
+              alt="Mar cinza visto de uma praia"
+            />
+            <figcaption>Arcadia, 04/05</figcaption>
+          </figure>
+
+          <figure class="photo-frame photo-side">
+            <img
+              src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=85"
+              alt="Ceu escuro com luzes distantes"
+            />
+          </figure>
+
+          <div class="note-card rebel-note">Nada<br />e normal</div>
+
+          <div class="film-strip" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-grid torn-edge" id="diario" aria-labelledby="diario-title">
+        <article class="timeline-panel">
+          <h2 id="diario-title">Linha do tempo</h2>
+          <ol class="timeline-list">
+            <li>
+              <time datetime="2019">2019</time>
+              <span>Primeiros cliques com a camera do avo.</span>
+            </li>
+            <li>
+              <time datetime="2021">2021</time>
+              <span>Descobri o filme e me apaixonei.</span>
+            </li>
+            <li>
+              <time datetime="2023">2023</time>
+              <span>Viagem sozinha. Tudo mudou.</span>
+            </li>
+          </ol>
+        </article>
+
+        <section class="collage-panel" id="galeria" aria-labelledby="galeria-title">
+          <h2 id="galeria-title">Colagens do diario</h2>
+          <div class="gallery-row">
+            <figure class="mini-polaroid">
+              <img
+                src="https://images.unsplash.com/photo-1513889961551-628c1e5e2ee9?auto=format&fit=crop&w=500&q=80"
+                alt="Roda gigante em preto e branco"
+              />
+              <figcaption>roda gigante, noite chuvosa</figcaption>
+            </figure>
+            <figure class="mini-polaroid">
+              <img
+                src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=500&q=80"
+                alt="Muro urbano com textura"
+              />
+              <figcaption>achado no muro da estacao</figcaption>
+            </figure>
+            <figure class="mini-polaroid">
+              <img
+                src="https://images.unsplash.com/photo-1475274047050-1d0c0975c63e?auto=format&fit=crop&w=500&q=80"
+                alt="Lua em ceu escuro"
+              />
+              <figcaption>lua de cinema e silencio</figcaption>
+            </figure>
+          </div>
+          <button class="tape-button" type="button" data-action="shuffle-gallery">
+            ver todas as colagens
+          </button>
+        </section>
+
+        <article class="pages-panel" id="arquivos" aria-labelledby="arquivos-title">
+          <h2 id="arquivos-title">Ultimas paginas</h2>
+          <div class="entry-list">
+            <button class="entry-note" type="button">
+              <span>12/05</span>
+              <strong>Cidade cinza</strong>
+              <small>Dias que parecem iguais, mas ninguem e.</small>
+            </button>
+            <button class="entry-note" type="button">
+              <span>07/05</span>
+              <strong>Rabiscos as 3am</strong>
+              <small>Ideias que so aparecem quando o mundo dorme.</small>
+            </button>
+            <button class="entry-note" type="button">
+              <span>02/05</span>
+              <strong>Sobre partir</strong>
+              <small>Entre a despedida e o comeco de algo novo.</small>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <section class="contact-strip" id="contato" aria-labelledby="contato-title">
+        <div>
+          <h2 id="contato-title">Deixe um recado no caderno</h2>
+          <p>
+            Esta primeira versao ja nasce pronta para trocar imagens por links
+            externos, plugar um dominio e publicar como site estatico.
+          </p>
+        </div>
+        <form class="contact-form">
+          <label>
+            Nome
+            <input type="text" name="name" placeholder="Seu nome" />
+          </label>
+          <label>
+            Recado
+            <textarea name="message" rows="3" placeholder="Escreva aqui"></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Colar recado</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
